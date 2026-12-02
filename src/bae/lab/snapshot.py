@@ -16,7 +16,8 @@ def build_snapshot() -> dict[str, Any]:
     if not src.exists():
         src = ROOT / "reports" / "dev.json"
     r = json.loads(src.read_text())
-    keep = ("seeds", "generated", "firms", "dossiers", "invoices_per_design", "table", "curve", "dossier_months", "guarantee", "extraction", "matching", "revision", "rollout", "einvoicing")
+    keep = ("seeds", "generated", "firms", "dossiers", "invoices_per_design", "table", "curve", "dossier_months", "guarantee", "extraction",
+            "matching", "revision", "rollout", "einvoicing")
     return {"source": src.stem, "labels": LABELS, **{k: r[k] for k in keep}}
 
 
