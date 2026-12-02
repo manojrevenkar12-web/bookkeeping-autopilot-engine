@@ -1,0 +1,49 @@
+# What the engine knows or assumes. Settings, not results.
+
+gate:                            # Autopilot: post with no accountant only where this holds
+  target_precision: 0.99         # share of automatically posted entries that must be right...
+  delta: 0.05                    # ...with probability at least 1 - delta (Clopper-Pearson, fixed-sequence testing down the grid)
+  grid: [0.5, 0.6, 0.7, 0.8, 0.85, 0.9, 0.93, 0.95, 0.97, 0.98, 0.99, 0.995, 0.998]
+  min_labels_dossier: 600        # below this, the dossier uses its firm's threshold (99% needs hundreds of labels)
+  min_labels_firm: 400           # below this, nothing is automated
+  shadow_months: 2               # every entry reviewed before Autopilot can switch on
+  qa_sample: 0.08                # afterwards, a random share of every entry is still reviewed (the unbiased label pool)
+  certify_from_month: 2          # the cold-start month's scores mean something else once memory exists
+
+extraction:
+  sum_tolerance_eur: 0.02        # excl. VAT + VAT must equal the total within this
+  rate_tolerance_eur: 0.05       # VAT must equal excl. VAT x a legal rate within this
+  model_fallback: true           # documents that fail the checks go to the document model
+  reliability:                   # prior share of readings that are right, by how they were read (the gate still certifies)
+    facturx: 0.999
+    rules_checked: 0.995
+    model_checked: 0.97
+    unchecked: 0.35
+  supplier_match: 0.55           # trigram similarity to reuse a supplier name already seen in this dossier
+
+matching:
+  date_window_days: [-10, 75]    # payment date minus invoice date
+  amount_tolerance_eur: 0.01
+  max_group: 3                   # one payment may settle up to this many invoices of one supplier
+
+memory:
+  prior_strength: 2.0            # pseudo-count of the broader evidence at each step from firm habit to dossier history
+
+costs:
+  accountant_eur_per_minute: 0.75
+  minutes:
+    review_suggestion: 0.6       # check a suggested posting and confirm it
+    correct_posting: 1.8         # fix a wrong suggestion
+    manual_posting: 2.5          # post from scratch
+    review_match: 0.4
+    manual_match: 1.5
+    fix_error_at_year_end: 12.0  # an error found during the annual review (révision)
+  model_eur_per_1k_tokens: 0.002
+  model_tokens: {extract: 2200, suggest: 600, match: 900, review: 1500}
+
+latency_ms:
+  parse_facturx: 15
+  rules_text: 40
+  model_extract: 2300
+  classifier: 8
+  matcher: 12

@@ -1,0 +1,826 @@
+{
+ "name": "dev",
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "config_hash": "985339d6203fadf6",
+ "generated": "2026-12-02",
+ "dossiers": 150,
+ "firms": 5,
+ "invoices_per_design": 142368,
+ "history_accuracy": 0.85918,
+ "table": [
+  {
+   "design": "manual",
+   "coverage": 0.0,
+   "coverage_last_quarter": 0.0,
+   "auto_precision": null,
+   "errors_per_1000": 9.90391,
+   "correction_rate": 0.25465,
+   "match_coverage": 0.0,
+   "match_precision": null,
+   "minutes_per_100": 402.673,
+   "eur_per_invoice": 3.02014,
+   "model_share": 0.0202,
+   "p95_latency_ms": 48.0,
+   "invoices": 142368
+  },
+  {
+   "design": "assignment_rules",
+   "coverage": 0.81867,
+   "coverage_last_quarter": 0.99264,
+   "auto_precision": 0.96136,
+   "errors_per_1000": 31.67847,
+   "correction_rate": 0.12207,
+   "match_coverage": 0.77599,
+   "match_precision": 0.99992,
+   "minutes_per_100": 74.35414,
+   "eur_per_invoice": 0.55774,
+   "model_share": 0.0202,
+   "p95_latency_ms": 48.0,
+   "invoices": 142368
+  },
+  {
+   "design": "llm_agent",
+   "coverage": 0.51531,
+   "coverage_last_quarter": 0.61977,
+   "auto_precision": 0.84179,
+   "errors_per_1000": 80.61503,
+   "correction_rate": 0.37641,
+   "match_coverage": 0.83341,
+   "match_precision": 0.97828,
+   "minutes_per_100": 181.9255,
+   "eur_per_invoice": 1.37174,
+   "model_share": 1.0,
+   "p95_latency_ms": 4664.84057,
+   "invoices": 142368
+  },
+  {
+   "design": "engine",
+   "coverage": 0.6206,
+   "coverage_last_quarter": 0.84525,
+   "auto_precision": 0.99665,
+   "errors_per_1000": 6.23033,
+   "correction_rate": 0.08599,
+   "match_coverage": 0.82663,
+   "match_precision": 0.99998,
+   "minutes_per_100": 47.43152,
+   "eur_per_invoice": 0.35583,
+   "model_share": 0.0202,
+   "p95_latency_ms": 48.0,
+   "invoices": 142368
+  },
+  {
+   "design": "no_memory",
+   "coverage": 0.21445,
+   "coverage_last_quarter": 0.30774,
+   "auto_precision": 0.99479,
+   "errors_per_1000": 8.98376,
+   "correction_rate": 0.31609,
+   "match_coverage": 0.82677,
+   "match_precision": 0.99998,
+   "minutes_per_100": 99.15142,
+   "eur_per_invoice": 0.74372,
+   "model_share": 0.0202,
+   "p95_latency_ms": 48.0,
+   "invoices": 142368
+  },
+  {
+   "design": "raw_threshold",
+   "coverage": 0.7562,
+   "coverage_last_quarter": 0.93813,
+   "auto_precision": 0.99433,
+   "errors_per_1000": 7.02405,
+   "correction_rate": 0.11605,
+   "match_coverage": 0.82629,
+   "match_precision": 0.99998,
+   "minutes_per_100": 40.72088,
+   "eur_per_invoice": 0.3055,
+   "model_share": 0.0202,
+   "p95_latency_ms": 48.0,
+   "invoices": 142368
+  },
+  {
+   "design": "no_facturx_parser",
+   "coverage": 0.31043,
+   "coverage_last_quarter": 0.42984,
+   "auto_precision": 0.99622,
+   "errors_per_1000": 8.43588,
+   "correction_rate": 0.05676,
+   "match_coverage": 0.82669,
+   "match_precision": 0.99998,
+   "minutes_per_100": 67.64196,
+   "eur_per_invoice": 0.50927,
+   "model_share": 0.44499,
+   "p95_latency_ms": 3324.85517,
+   "invoices": 142368
+  },
+  {
+   "design": "no_checks",
+   "coverage": 0.23115,
+   "coverage_last_quarter": 0.39838,
+   "auto_precision": 0.9996,
+   "errors_per_1000": 7.85991,
+   "correction_rate": 0.05834,
+   "match_coverage": 0.82653,
+   "match_precision": 0.99998,
+   "minutes_per_100": 71.97987,
+   "eur_per_invoice": 0.53986,
+   "model_share": 0.00319,
+   "p95_latency_ms": 48.0,
+   "invoices": 142368
+  }
+ ],
+ "per_seed": {
+  "1": [
+   {
+    "design": "assignment_rules",
+    "coverage": 0.81804,
+    "coverage_last_quarter": 0.99285,
+    "auto_precision": 0.95961,
+    "errors_per_1000": 32.91771,
+    "correction_rate": 0.12497,
+    "match_coverage": 0.77691,
+    "match_precision": 0.99994,
+    "minutes_per_100": 75.9308,
+    "eur_per_invoice": 0.56957,
+    "model_share": 0.02028,
+    "p95_latency_ms": 48.0,
+    "invoices": 48120
+   },
+   {
+    "design": "llm_agent",
+    "coverage": 0.51446,
+    "coverage_last_quarter": 0.61588,
+    "auto_precision": 0.84186,
+    "errors_per_1000": 81.00582,
+    "correction_rate": 0.38371,
+    "match_coverage": 0.83453,
+    "match_precision": 0.97944,
+    "minutes_per_100": 181.76101,
+    "eur_per_invoice": 1.37051,
+    "model_share": 1.0,
+    "p95_latency_ms": 4674.21145,
+    "invoices": 48120
+   },
+   {
+    "design": "engine",
+    "coverage": 0.61858,
+    "coverage_last_quarter": 0.85902,
+    "auto_precision": 0.99587,
+    "errors_per_1000": 6.87864,
+    "correction_rate": 0.09275,
+    "match_coverage": 0.8272,
+    "match_precision": 1.0,
+    "minutes_per_100": 48.71467,
+    "eur_per_invoice": 0.36545,
+    "model_share": 0.02028,
+    "p95_latency_ms": 48.0,
+    "invoices": 48120
+   }
+  ],
+  "2": [
+   {
+    "design": "assignment_rules",
+    "coverage": 0.81927,
+    "coverage_last_quarter": 0.99216,
+    "auto_precision": 0.96379,
+    "errors_per_1000": 29.83802,
+    "correction_rate": 0.11449,
+    "match_coverage": 0.77464,
+    "match_precision": 1.0,
+    "minutes_per_100": 71.88384,
+    "eur_per_invoice": 0.53922,
+    "model_share": 0.02001,
+    "p95_latency_ms": 48.0,
+    "invoices": 46920
+   },
+   {
+    "design": "llm_agent",
+    "coverage": 0.51835,
+    "coverage_last_quarter": 0.62114,
+    "auto_precision": 0.84121,
+    "errors_per_1000": 80.7971,
+    "correction_rate": 0.36998,
+    "match_coverage": 0.83326,
+    "match_precision": 0.97686,
+    "minutes_per_100": 182.73124,
+    "eur_per_invoice": 1.37778,
+    "model_share": 1.0,
+    "p95_latency_ms": 4653.70585,
+    "invoices": 46920
+   },
+   {
+    "design": "engine",
+    "coverage": 0.59307,
+    "coverage_last_quarter": 0.83538,
+    "auto_precision": 0.99748,
+    "errors_per_1000": 5.9676,
+    "correction_rate": 0.07207,
+    "match_coverage": 0.82658,
+    "match_precision": 0.99994,
+    "minutes_per_100": 48.11637,
+    "eur_per_invoice": 0.36096,
+    "model_share": 0.02001,
+    "p95_latency_ms": 48.0,
+    "invoices": 46920
+   }
+  ],
+  "3": [
+   {
+    "design": "assignment_rules",
+    "coverage": 0.81871,
+    "coverage_last_quarter": 0.9929,
+    "auto_precision": 0.96075,
+    "errors_per_1000": 32.24307,
+    "correction_rate": 0.12655,
+    "match_coverage": 0.77639,
+    "match_precision": 0.99983,
+    "minutes_per_100": 75.20009,
+    "eur_per_invoice": 0.56409,
+    "model_share": 0.02031,
+    "p95_latency_ms": 48.0,
+    "invoices": 47328
+   },
+   {
+    "design": "llm_agent",
+    "coverage": 0.51316,
+    "coverage_last_quarter": 0.62238,
+    "auto_precision": 0.8423,
+    "errors_per_1000": 80.03719,
+    "correction_rate": 0.37532,
+    "match_coverage": 0.83243,
+    "match_precision": 0.9785,
+    "minutes_per_100": 181.29395,
+    "eur_per_invoice": 1.36701,
+    "model_share": 1.0,
+    "p95_latency_ms": 4669.81484,
+    "invoices": 47328
+   },
+   {
+    "design": "engine",
+    "coverage": 0.64995,
+    "coverage_last_quarter": 0.84102,
+    "auto_precision": 0.99665,
+    "errors_per_1000": 5.83164,
+    "correction_rate": 0.0942,
+    "match_coverage": 0.82611,
+    "match_precision": 1.0,
+    "minutes_per_100": 45.44794,
+    "eur_per_invoice": 0.34095,
+    "model_share": 0.02031,
+    "p95_latency_ms": 48.0,
+    "invoices": 47328
+   }
+  ]
+ },
+ "curve": {
+  "assignment_rules": {
+   "coverage": [
+    0.0,
+    0.0,
+    0.94201,
+    0.96839,
+    0.9807,
+    0.98373,
+    0.98913,
+    0.98955,
+    0.99258,
+    0.99191,
+    0.99359,
+    0.99241
+   ],
+   "auto_precision": [
+    null,
+    null,
+    0.9609,
+    0.95987,
+    0.96244,
+    0.96119,
+    0.96242,
+    0.96099,
+    0.96085,
+    0.96193,
+    0.96216,
+    0.96085
+   ],
+   "errors_per_1000": [
+    9.77748,
+    9.69319,
+    35.23264,
+    36.83412,
+    35.14835,
+    36.41268,
+    34.89548,
+    36.2441,
+    37.59272,
+    36.07552,
+    35.23264,
+    37.0027
+   ],
+   "minutes_per_100": [
+    90.67768,
+    65.56305,
+    9.5027,
+    7.40897,
+    6.57957,
+    6.13958,
+    6.07889,
+    5.96763,
+    5.5327,
+    5.6996,
+    5.8766,
+    5.68948
+   ]
+  },
+  "llm_agent": {
+   "coverage": [
+    0.0,
+    0.0,
+    0.61354,
+    0.62348,
+    0.6266,
+    0.60966,
+    0.62028,
+    0.61741,
+    0.61345,
+    0.6223,
+    0.6218,
+    0.61522
+   ],
+   "auto_precision": [
+    null,
+    null,
+    0.84462,
+    0.84331,
+    0.83966,
+    0.84612,
+    0.83503,
+    0.84041,
+    0.83869,
+    0.84681,
+    0.83964,
+    0.84368
+   ],
+   "errors_per_1000": [
+    9.77748,
+    9.69319,
+    92.21173,
+    94.6561,
+    97.26905,
+    92.21173,
+    97.94336,
+    95.24612,
+    96.08901,
+    91.79029,
+    96.76332,
+    93.72893
+   ],
+   "minutes_per_100": [
+    93.83345,
+    93.56035,
+    49.13183,
+    46.83075,
+    46.82063,
+    48.4238,
+    47.44268,
+    47.70566,
+    48.0445,
+    47.37188,
+    47.08361,
+    47.39717
+   ]
+  },
+  "engine": {
+   "coverage": [
+    0.0,
+    0.0,
+    0.36489,
+    0.66613,
+    0.66647,
+    0.7559,
+    0.80521,
+    0.81861,
+    0.83429,
+    0.83741,
+    0.8439,
+    0.85443
+   ],
+   "auto_precision": [
+    null,
+    null,
+    0.99446,
+    0.99658,
+    0.99659,
+    0.99732,
+    0.99655,
+    0.99671,
+    0.99656,
+    0.99638,
+    0.9968,
+    0.99734
+   ],
+   "errors_per_1000": [
+    9.77748,
+    9.69319,
+    8.51315,
+    5.64734,
+    6.57451,
+    4.21443,
+    5.64734,
+    4.63587,
+    5.39447,
+    4.97303,
+    5.05732,
+    4.63587
+   ],
+   "minutes_per_100": [
+    90.67768,
+    64.72353,
+    43.20465,
+    25.43324,
+    25.07923,
+    19.56676,
+    17.5944,
+    16.29467,
+    15.24275,
+    15.17195,
+    14.90391,
+    13.90762
+   ]
+  },
+  "raw_threshold": {
+   "coverage": [
+    0.0,
+    0.0,
+    0.85258,
+    0.86868,
+    0.88798,
+    0.90357,
+    0.904,
+    0.91613,
+    0.92701,
+    0.92793,
+    0.93982,
+    0.94665
+   ],
+   "auto_precision": [
+    null,
+    null,
+    0.99081,
+    0.9935,
+    0.99393,
+    0.99487,
+    0.99329,
+    0.99531,
+    0.99491,
+    0.99555,
+    0.99498,
+    0.99582
+   ],
+   "errors_per_1000": [
+    9.77748,
+    9.69319,
+    9.35604,
+    6.99595,
+    7.50169,
+    5.81591,
+    7.33311,
+    4.88874,
+    6.40593,
+    5.39447,
+    5.98449,
+    5.1416
+   ],
+   "minutes_per_100": [
+    90.67768,
+    64.72353,
+    15.6878,
+    13.87222,
+    12.51686,
+    11.15138,
+    11.81389,
+    10.7822,
+    9.90728,
+    10.03372,
+    9.58867,
+    8.79467
+   ]
+  },
+  "no_memory": {
+   "coverage": [
+    0.0,
+    0.0,
+    0.17599,
+    0.18788,
+    0.21106,
+    0.24216,
+    0.26205,
+    0.2849,
+    0.28616,
+    0.2913,
+    0.33125,
+    0.30066
+   ],
+   "auto_precision": [
+    null,
+    null,
+    0.99377,
+    0.99507,
+    0.99401,
+    0.99234,
+    0.9926,
+    0.9932,
+    0.99588,
+    0.99566,
+    0.99847,
+    0.99523
+   ],
+   "errors_per_1000": [
+    9.77748,
+    9.69319,
+    8.68173,
+    7.50169,
+    10.70465,
+    8.51315,
+    10.78894,
+    8.42886,
+    9.27175,
+    8.26028,
+    7.24882,
+    8.93459
+   ],
+   "minutes_per_100": [
+    90.67768,
+    90.4147,
+    80.96763,
+    80.23432,
+    78.64633,
+    76.86615,
+    75.71814,
+    74.82805,
+    74.33749,
+    74.45381,
+    72.40054,
+    73.46258
+   ]
+  }
+ },
+ "guarantee": {
+  "target": 0.99,
+  "normal": {
+   "engine": {
+    "coverage_last_quarter": 0.84525,
+    "auto_precision": 0.99665,
+    "cells": 45,
+    "below_target": 0,
+    "worst": 0.99022,
+    "share_below": 0.0
+   },
+   "raw_threshold": {
+    "coverage_last_quarter": 0.93813,
+    "auto_precision": 0.99433,
+    "cells": 45,
+    "below_target": 3,
+    "worst": 0.98685,
+    "share_below": 0.06667
+   }
+  },
+  "unusual_conventions": {
+   "engine": {
+    "coverage_last_quarter": 0.72349,
+    "auto_precision": 0.99728,
+    "cells": 15,
+    "below_target": 0,
+    "worst": 0.99305,
+    "share_below": 0.0
+   },
+   "raw_threshold": {
+    "coverage_last_quarter": 0.87712,
+    "auto_precision": 0.99408,
+    "cells": 15,
+    "below_target": 1,
+    "worst": 0.98955,
+    "share_below": 0.06667
+   }
+  }
+ },
+ "extraction": {
+  "engine": {
+   "facturx": {
+    "read_right": 1.0,
+    "model_share": 0.0,
+    "checks_passed": 1.0,
+    "auto_read_errors_per_1000": 0.0,
+    "n": 60477
+   },
+   "pdf": {
+    "read_right": 1.0,
+    "model_share": 0.0,
+    "checks_passed": 1.0,
+    "auto_read_errors_per_1000": 0.0,
+    "n": 53106
+   },
+   "scan": {
+    "read_right": 0.99343,
+    "model_share": 0.09991,
+    "checks_passed": 0.99343,
+    "auto_read_errors_per_1000": 0.79903,
+    "n": 28785
+   },
+   "tokens_per_invoice": 44.44257
+  },
+  "no_checks": {
+   "facturx": {
+    "read_right": 1.0,
+    "model_share": 0.0,
+    "checks_passed": 1.0,
+    "auto_read_errors_per_1000": 0.0,
+    "n": 60477
+   },
+   "pdf": {
+    "read_right": 1.0,
+    "model_share": 0.0,
+    "checks_passed": 1.0,
+    "auto_read_errors_per_1000": 0.0,
+    "n": 53106
+   },
+   "scan": {
+    "read_right": 0.95536,
+    "model_share": 0.01577,
+    "checks_passed": 1.0,
+    "auto_read_errors_per_1000": 0.27792,
+    "n": 28785
+   },
+   "tokens_per_invoice": 7.01562
+  },
+  "no_facturx_parser": {
+   "facturx": {
+    "read_right": 0.99281,
+    "model_share": 1.0,
+    "checks_passed": 0.99264,
+    "auto_read_errors_per_1000": 0.0,
+    "n": 60477
+   },
+   "pdf": {
+    "read_right": 1.0,
+    "model_share": 0.0,
+    "checks_passed": 1.0,
+    "auto_read_errors_per_1000": 0.0,
+    "n": 53106
+   },
+   "scan": {
+    "read_right": 0.99343,
+    "model_share": 0.09991,
+    "checks_passed": 0.99343,
+    "auto_read_errors_per_1000": 0.5211,
+    "n": 28785
+   },
+   "tokens_per_invoice": 978.98826
+  },
+  "llm_agent": {
+   "facturx": {
+    "read_right": 0.99281,
+    "model_share": 1.0,
+    "checks_passed": 0.0,
+    "auto_read_errors_per_1000": 0.72755,
+    "n": 60477
+   },
+   "pdf": {
+    "read_right": 0.97861,
+    "model_share": 1.0,
+    "checks_passed": 0.0,
+    "auto_read_errors_per_1000": 2.29729,
+    "n": 53106
+   },
+   "scan": {
+    "read_right": 0.94483,
+    "model_share": 1.0,
+    "checks_passed": 0.0,
+    "auto_read_errors_per_1000": 6.39222,
+    "n": 28785
+   },
+   "tokens_per_invoice": 2800.0
+  }
+ },
+ "matching": {
+  "assignment_rules": {
+   "single": {
+    "coverage": 0.83151,
+    "precision": 0.99996,
+    "n": 124700
+   },
+   "grouped": {
+    "coverage": 0.0,
+    "precision": null,
+    "n": 3697
+   },
+   "instalment": {
+    "coverage": 0.00076,
+    "precision": 0.0,
+    "n": 5230
+   }
+  },
+  "llm_agent": {
+   "single": {
+    "coverage": 0.8335,
+    "precision": 0.97939,
+    "n": 127301
+   },
+   "grouped": {
+    "coverage": 0.8279,
+    "precision": 1.0,
+    "n": 1993
+   },
+   "instalment": {
+    "coverage": 0.83327,
+    "precision": 0.94309,
+    "n": 5230
+   }
+  },
+  "engine": {
+   "single": {
+    "coverage": 0.83331,
+    "precision": 0.99999,
+    "n": 124695
+   },
+   "grouped": {
+    "coverage": 0.76865,
+    "precision": 0.99965,
+    "n": 3700
+   },
+   "instalment": {
+    "coverage": 0.70841,
+    "precision": 1.0,
+    "n": 5230
+   }
+  }
+ },
+ "revision": {
+  "budget_share": 0.02,
+  "entries": 142939,
+  "planted": 2577,
+  "recall": 0.8483,
+  "precision": 0.76523,
+  "random_recall": 0.02206,
+  "llm_recall": 0.40103,
+  "llm_false_flags": 4286,
+  "by_kind": {
+   "duplicate": {
+    "planted": 571,
+    "found": 457
+   },
+   "vat_rate": {
+    "planted": 792,
+    "found": 727
+   },
+   "capitalise": {
+    "planted": 950,
+    "found": 950
+   },
+   "amount_outlier": {
+    "planted": 264,
+    "found": 52
+   }
+  }
+ },
+ "rollout": {
+  "dossiers": 450,
+  "treated": 210,
+  "minutes_per_100": {
+   "estimate": -21.01335,
+   "lo": -26.23525,
+   "hi": -16.31611,
+   "truth": -20.17063
+  },
+  "errors_per_1000": {
+   "estimate": -27.84102,
+   "lo": -32.36386,
+   "hi": -23.91281,
+   "truth": -26.82305
+  }
+ },
+ "einvoicing": {
+  "0.3": {
+   "coverage_last_quarter": 0.8542,
+   "minutes_per_100": 51.4175,
+   "model_share": 0.025,
+   "eur_per_invoice": 0.38574
+  },
+  "0.55": {
+   "coverage_last_quarter": 0.85902,
+   "minutes_per_100": 48.71467,
+   "model_share": 0.02028,
+   "eur_per_invoice": 0.36545
+  },
+  "0.9": {
+   "coverage_last_quarter": 0.90324,
+   "minutes_per_100": 45.5586,
+   "model_share": 0.01424,
+   "eur_per_invoice": 0.34175
+  }
+ },
+ "runtime_s": 639.6
+}

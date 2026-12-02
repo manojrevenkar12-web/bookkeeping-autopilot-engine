@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+spark-warehouse/
+metastore_db/
+derby.log
+reports/dev_*.csv.gz
+reports/dev_quick*

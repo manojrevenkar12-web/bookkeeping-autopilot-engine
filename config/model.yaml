@@ -1,0 +1,20 @@
+# Error profile of the simulated document and language models. Read only by lab/. Rates are assumptions.
+extract:                          # a vision-language model reading the document
+  field_error: {facturx: 0.001, pdf: 0.02, scan: 0.07}
+  multi_rate_error: 0.15          # misses the second VAT rate
+  confidence_when_wrong: [3, 2]   # Beta parameters of its self-reported confidence
+  confidence_when_right: [12, 1.2]
+  latency_ms: 2300
+suggest:                          # an LLM asked for the account without the firm's history
+  majority_account: 0.92          # picks the most common account for the kind
+  wrong_kind: 0.04                # misreads what was bought
+  confidence_when_wrong: [6, 2]
+  confidence_when_right: [10, 1.5]
+match:
+  correct_single: 0.95
+  correct_group: 0.55
+review:
+  recall: {duplicate: 0.7, wrong_vat: 0.55, missed_capitalisation: 0.5, amount_outlier: 0.3}
+  false_flags_per_100: 3.0
+accountant:
+  error: 0.01                     # people make mistakes too

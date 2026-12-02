@@ -1,0 +1,47 @@
+# The slice of the French chart of accounts (Plan comptable général) the engine posts purchases to.
+# Each kind of purchase has the accounts firms actually use for it; which one a firm picks is its convention.
+# vat: the rate an invoice of this kind normally carries.
+accounts:
+  "607": {label: "Achats de marchandises", vat: 20}
+  "6061": {label: "Fournitures non stockables (eau, énergie, carburant)", vat: 20}
+  "6063": {label: "Fournitures d'entretien et petit équipement", vat: 20}
+  "6064": {label: "Fournitures administratives", vat: 20}
+  "6132": {label: "Locations immobilières", vat: 20}
+  "6135": {label: "Locations mobilières", vat: 20}
+  "6156": {label: "Maintenance", vat: 20}
+  "616": {label: "Primes d'assurances", vat: 0}
+  "6226": {label: "Honoraires", vat: 20}
+  "6231": {label: "Annonces et insertions", vat: 20}
+  "6251": {label: "Voyages et déplacements", vat: 10}
+  "6256": {label: "Missions", vat: 10}
+  "6257": {label: "Réceptions", vat: 10}
+  "626": {label: "Frais postaux et de télécommunications", vat: 20}
+  "627": {label: "Services bancaires et assimilés", vat: 0}
+  "6185": {label: "Frais de colloques, séminaires, conférences", vat: 20}
+  "651": {label: "Redevances pour concessions, logiciels", vat: 20}
+  "2183": {label: "Matériel de bureau et matériel informatique", vat: 20}
+
+kinds:                       # kind of purchase -> accounts firms use for it (first is the most common)
+  energy: ["6061"]
+  fuel: ["6061", "6251"]
+  office_supplies: ["6064", "6063"]
+  small_equipment: ["6063", "6064"]
+  computer: ["6063", "2183"]
+  marketplace: ["6063", "6064", "607"]
+  saas: ["651", "6135", "6156"]
+  rent: ["6132"]
+  vehicle_lease: ["6135"]
+  maintenance: ["6156"]
+  insurance: ["616"]
+  accountant_lawyer: ["6226"]
+  advertising: ["6231"]
+  train_flight: ["6251"]
+  hotel: ["6256", "6251"]
+  restaurant: ["6257", "6256"]
+  telecom: ["626"]
+  bank_fees: ["627"]
+  training: ["6185", "6226"]
+  goods_for_resale: ["607"]
+
+legal_vat_rates: [0, 2.1, 5.5, 10, 20]
+capitalise_above_eur: 500       # equipment above this (excl. VAT) is an asset (2183), not an expense

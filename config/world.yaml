@@ -1,0 +1,32 @@
+# The simulated accounting firms, their client companies (dossiers) and the hidden truth. Read only by world/ and lab/.
+seeds: {dev: [1, 2, 3], heldout: [41, 42, 43]}
+firms: 5
+dossiers_per_firm: 30
+months: 12
+suppliers: 220
+invoices_per_dossier_month: {low: 8, high: 45}
+sectors: {services: 0.45, retail: 0.25, construction: 0.15, hospitality: 0.15}
+history_invoices: 30000          # last year's postings across all firms: trains the global models
+
+formats_by_month:                # share of e-invoices (Factur-X) rises after the September 2026 mandate
+  facturx_start: 0.30
+  facturx_end: 0.55
+  scan_share_of_rest: 0.35       # the rest are PDFs with a text layer
+ocr_char_error: {low: 0.01, high: 0.06}
+multi_rate_share: 0.12           # restaurant and retail invoices with two VAT rates
+
+conventions:
+  firm_follows_majority: 0.55    # probability a firm uses the most common account for an ambiguous kind
+  dossier_override: 0.12         # a dossier with its own habit for one kind, on top of the firm's
+
+payments:
+  method: {sepa_debit: 0.35, card: 0.30, transfer: 0.35}
+  grouped_share: 0.08            # one transfer pays several invoices of one supplier
+  partial_share: 0.03            # paid in two instalments
+  unpaid_share: 0.05             # still open at month end
+  delay_days: {sepa_debit: [0, 12], card: [-2, 1], transfer: [5, 60]}
+
+planted_errors:                  # what the annual review should find
+  duplicate: 0.004
+  wrong_vat: 0.006
+  missed_capitalisation: 0.4     # share of computer purchases above the threshold booked as expense by mistake

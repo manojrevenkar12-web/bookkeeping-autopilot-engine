@@ -1,0 +1,57 @@
+/* Ledger paper: pale green surface, ink-green text. Series colours validated with the dataviz palette checker
+   (light surface, all pairs, CVD-safe); the amber needs visible labels, which every chart carries. */
+:root {
+  --paper: #eff4ee;
+  --sheet: #f8faf7;
+  --ink: #1d2b23;
+  --ink-soft: #4f6155;
+  --rule: #c3d1c4;
+  --engine: #1a7f5a;
+  --rules: #6a5acd;
+  --llm: #d08a2e;
+  --bad: #b3362d;
+  --ramp-0: #e2ebe3;
+  --ramp-1: #b9d6c4;
+  --ramp-2: #7fb69a;
+  --ramp-3: #3f8f68;
+  --ramp-4: #135c3d;
+
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --step--1: 0.875rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3rem;
+  --step-2: 1.7rem;
+  --step-3: 2.3rem;
+  --step-4: clamp(2.5rem, 5.6vw, 4.2rem);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+  --measure: 66ch;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font-family: var(--font-body); font-size: var(--step-0); line-height: 1.55; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.08; margin: 0; letter-spacing: -0.015em; }
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-1); }
+p { margin: 0; max-width: var(--measure); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--rule); }
+th:first-child, td:first-child { text-align: left; }
+th { font-weight: 600; font-size: var(--step--1); color: var(--ink-soft); vertical-align: bottom; }
+code { font-size: 0.9em; background: var(--sheet); padding: 0 0.3em; border-radius: 3px; }
+.page { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-4) var(--space-6); }
+.section { padding-top: var(--space-6); display: grid; gap: var(--space-4); }
+.lede { color: var(--ink-soft); font-size: var(--step-1); line-height: 1.45; }
+.note { color: var(--ink-soft); font-size: var(--step--1); }
+.swatch { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 2px; margin-right: 0.4em; vertical-align: -0.05em; }
+.scroll { overflow-x: auto; }
+.toggle { justify-self: start; font: inherit; font-weight: 600; background: none; border: 2px solid var(--ink); color: var(--ink); padding: var(--space-2) var(--space-4); border-radius: 3px; cursor: pointer; }
+.toggle:hover { background: var(--ink); color: var(--paper); }
+.bad { color: var(--bad); font-weight: 700; }
